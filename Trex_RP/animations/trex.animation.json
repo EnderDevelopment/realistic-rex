@@ -1,0 +1,53 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.endredev.trex.walk": {
+      "loop": true,
+      "bones": {
+        "leg_left": { "rotation": ["math.cos(query.anim_time * 28.0) * 45.0", 0, 0] },
+        "leg_right": { "rotation": ["math.cos(query.anim_time * 28.0 + 180.0) * 45.0", 0, 0] },
+        "tail1": { "rotation": [0, "math.cos(query.anim_time * 14.0) * 12.0", 0] },
+        "tail2": { "rotation": [0, "math.cos(query.anim_time * 14.0 + 40.0) * 16.0", 0] },
+        "body": { "rotation": [0, 0, "math.cos(query.anim_time * 28.0) * 2.0"] },
+        "neck": { "rotation": [0, 0, "math.cos(query.anim_time * 28.0) * -2.0"] }
+      }
+    },
+    "animation.endredev.trex.idle": {
+      "loop": true,
+      "bones": {
+        "body": { "rotation": [0, 0, 0] },
+        "neck": { "rotation": ["math.sin(query.anim_time * 4.0) * 3.0", 0, 0] },
+        "tail1": { "rotation": [0, "math.sin(query.anim_time * 3.0) * 6.0", 0] },
+        "tail2": { "rotation": [0, "math.sin(query.anim_time * 3.0 + 40.0) * 8.0", 0] }
+      }
+    },
+    "animation.endredev.trex.attack": {
+      "loop": false,
+      "animation_length": 0.6,
+      "bones": {
+        "neck": {
+          "rotation": {
+            "0.0": [20, 0, 0],
+            "0.25": [-30, 0, 0],
+            "0.6": [20, 0, 0]
+          }
+        },
+        "head": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-15, 0, 0],
+            "0.6": [0, 0, 0]
+          }
+        },
+        "jaw": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.15": [40, 0, 0],
+            "0.4": [40, 0, 0],
+            "0.6": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

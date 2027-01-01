@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.endredev.trex.general": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": ["idle"],
+          "transitions": [
+            { "walk": "query.is_moving" },
+            { "attack": "query.is_delayed_attacking" }
+          ]
+        },
+        "walk": {
+          "animations": ["walk"],
+          "transitions": [
+            { "idle": "!query.is_moving" },
+            { "attack": "query.is_delayed_attacking" }
+          ]
+        },
+        "attack": {
+          "animations": ["attack"],
+          "transitions": [
+            { "idle": "!query.is_delayed_attacking && !query.is_moving" },
+            { "walk": "!query.is_delayed_attacking && query.is_moving" }
+          ]
+        }
+      }
+    }
+  }
+}

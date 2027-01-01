@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "endredev:trex",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/trex" },
+      "geometry": { "default": "geometry.endredev.trex" },
+      "animations": {
+        "walk": "animation.endredev.trex.walk",
+        "idle": "animation.endredev.trex.idle",
+        "attack": "animation.endredev.trex.attack",
+        "general": "controller.animation.endredev.trex.general"
+      },
+      "scripts": {
+        "animate": ["general"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "sounds": {
+        "ambient": "endredev.trex.ambient",
+        "hurt": "endredev.trex.hurt",
+        "death": "endredev.trex.death"
+      },
+      "spawn_egg": {
+        "base_color": "#4a5d23",
+        "overlay_color": "#8b6f47"
+      }
+    }
+  }
+}
